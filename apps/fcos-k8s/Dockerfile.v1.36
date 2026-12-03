@@ -1,4 +1,4 @@
-FROM quay.io/fedora/fedora-coreos:stable@sha256:a47a39fb7cc50b38d9e9bc28bc3c3a821b44fa7ab937c0bff38e052e05a84e1f
+FROM quay.io/fedora/fedora-coreos:stable@sha256:e936aceab105c8c3317aa42dedb1f2838ab78aee6f89a4dec7ac14130620adce
 
 LABEL   org.opencontainers.image.authors="heathcliff@heathcliff.eu" \
         org.opencontainers.image.description="Fedora CoreOS with Kubernetes and CRI-O" \
