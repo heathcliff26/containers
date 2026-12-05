@@ -13,5 +13,8 @@ VOLUME /var/log/squid \
 	/var/spool/squid
 
 COPY entrypoint.sh /usr/local/bin/entrypoint.sh
+
+USER squid
+
 ENTRYPOINT ["entrypoint.sh"]
 CMD ["-f", "/etc/squid/squid.conf", "-NYC"]
