@@ -32,7 +32,7 @@ RUN set -e; \
     rustup component add rustfmt;
 
 # renovate: datasource=github-releases depName=goreleaser/goreleaser extractVersion=^(?<version>.*)$
-ENV GORELEASER_VERSION=v2.20.4
+ENV GORELEASER_VERSION=v2.20.5
 
 # Installing goreleaser
 RUN set -e; \
