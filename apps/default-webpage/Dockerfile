@@ -1,4 +1,4 @@
-FROM ghcr.io/heathcliff26/simple-fileserver:v1.4.0@sha256:c5fcae152aa009ff7155379e542c45c2258045d5da3b2951c063033b6e2f922b
+FROM ghcr.io/heathcliff26/simple-fileserver:v1.4.1@sha256:7410904d737f30aef3515d3af7b6ca326f361806a615308503d1a4da5edc566e
 
 LABEL   org.opencontainers.image.authors="heathcliff@heathcliff.eu" \
         org.opencontainers.image.description="Placeholder webpage served with simple-fileserver" \
