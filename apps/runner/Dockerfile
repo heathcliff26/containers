@@ -1,7 +1,7 @@
 ###############################################################################
 # BEGIN cosign-bin
 # Compile the binary
-FROM ghcr.io/sigstore/cosign/cosign:v3.1.6 AS cosign-bin
+FROM ghcr.io/sigstore/cosign/cosign:v3.1.7 AS cosign-bin
 
 #
 # END cosign-bin
