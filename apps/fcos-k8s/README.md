@@ -14,7 +14,7 @@ sudo rpm-ostree rebase -r ostree-unverified-registry:ghcr.io/heathcliff26/fcos-k
 Please not that when creating a cluster you need to change the `flex-volume-plugin-dir` to a writeable location.
 This can be achieved using a kubeadm configuration file:
 ```
-apiVersion: kubeadm.k8s.io/v1beta3
+apiVersion: kubeadm.k8s.io/v1beta4
 kind: ClusterConfiguration
 controllerManager:
   extraArgs:
